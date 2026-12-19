@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T11:01:23.609Z",
-  "documentCount": 157,
+  "generatedAt": "2026-12-19T10:32:14.933Z",
+  "documentCount": 154,
   "sourceCounts": {
-    "playoba": 143,
+    "playoba": 140,
     "ondeck": 14
   },
   "freshness": {
-    "playoba": "2026-12-18T11:01:16.491Z",
+    "playoba": "2026-12-19T10:31:54.516Z",
     "ondeck": "2026-05-11T12:58:45.093Z"
   },
   "authCapabilities": {
